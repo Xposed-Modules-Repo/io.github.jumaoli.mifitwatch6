@@ -33,7 +33,7 @@
 
 ## 已验证
 
-- 小米运动健康 9.25.410 / Android 17 / HyperOS 4
+- 小米运动健康Android 17 / HyperOS 4
 - 手表 5 eSIM（`miwear.watch.o61lte`）→ 手表 6 eSIM（`miwear.watch.q61lte`）
 
 ## 原理
